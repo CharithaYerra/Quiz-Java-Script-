@@ -1,0 +1,94 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: linear-gradient(to right, #36571a 0%, #bfd94f 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+
+.container {
+  width: 90%;
+  max-width: 700px;
+  background-color: #f8f9fa;
+  padding: 40px 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.container:hover {
+  transform: scale(1.01);
+}
+
+
+h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 26px;
+}
+
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background-color: #ffffff;
+  margin-bottom: 15px;
+  padding: 12px 15px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  transition: background-color 0.2s ease;
+  border: 1px solid #ddd;
+}
+
+li:hover {
+  background-color: #f1f1f1;
+}
+
+
+input[type="radio"] {
+  transform: scale(1.2);
+  accent-color: #4e7c34;
+}
+
+label {
+  margin-left: 10px;
+  font-size: 16px;
+  color: #333;
+  cursor: pointer;
+  flex: 1;
+}
+
+
+button {
+  display: block;
+  margin: 30px auto 0;
+  padding: 14px 35px;
+  background-color: #4e7c34;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #bbef8d;
+  transform: translateY(-2px);
+}

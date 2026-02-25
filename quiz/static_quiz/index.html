@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Demo</title>
+    <link rel="stylesheet" href="styles.css" />
+
+
+</head>
+<body>
+    <div class="container">
+        <h1>Quiz Demo</h1>
+        <hr>
+        <form class="form-block">
+            <div class="question-block">
+                <p>Java Script is _________  language</p>
+                <label><input type="radio" id="q1a" name="qu1" value ="1">Scripting</label>
+                <label><input type="radio" id="q1b" name="qu1" value ="2">Programming</label>
+                <label><input type="radio" id="q1c" name="qu1" value ="3">Coding</label>
+                <label><input type="radio" id="q1d" name="qu1" value ="4">React</label>
+            </div>
+            <div class="question-block">
+                <p> What is the output of console.log(typeof null)?</p>
+                
+                <label><input type="radio" name="qu2" value ="1" id="q2a">object
+
+</label>
+                <label><input type="radio" name="qu2" value ="2" id="q2b">Null</label>
+                <label><input type="radio" name="qu2" value ="3" id="q2c">undefined</label>
+                <label><input type="radio" name="qu2" value ="4" id="q2d">string</label>
+            </div><div class="question-block">
+                <p> What is the output of console.log("A"-1)?</p>
+                <label><input type="radio" name="qu3" value ="1" id="q3a">NaN</label>
+                <label><input type="radio" name="qu3" value ="2" id="q3b">A-1</label>
+                <label><input type="radio" name="qu3" value ="3" id="q3c">undefined</label>
+                <label><input type="radio" name="qu3" value ="4" id="q3d">null</label>
+            </div>
+            <div class="button-row">
+            <button type="button" onclick="checkAnswers()">Submit</button>
+            <button type="button" onclick="restart()">Restart</button>
+            </div>
+        </form>
+        <div id="result"></div>
+    </div>
+    <script src="jscript.js"></script>
+    
+</body>
+</html>
